@@ -1,0 +1,12 @@
+{
+  "input": {
+    "prompt": "A majestic golden retriever running through a sunlit meadow filled with wildflowers, cinematic lighting, slow motion, 4K quality",
+    "num_frames": 97,
+    "num_inference_steps": 50,
+    "guidance_scale": 6.0,
+    "height": 544,
+    "width": 960,
+    "fps": 24,
+    "seed": 42
+  }
+}
